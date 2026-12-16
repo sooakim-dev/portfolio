@@ -15,14 +15,14 @@
 <nav>
   <div class="nav-inner">
     <a class="brand" href="#top">Sooa Kim</a>
-    <div class="links">
-      <a href="#about">About</a>
-      <a href="#objective">Objective</a>
-      <a href="#resume">Resume</a>
-      <a href="#cover-letter">Cover Letter</a>
-      <a href="#pitch">Pitch</a>
-      <a href="#projects">Projects</a>
-    </div>
+  </div>
+  <div class="tabs" id="tabs">
+    <a href="#about">About</a>
+    <a href="#objective">Objective</a>
+    <a href="#resume">Resume</a>
+    <a href="#cover-letter">Cover Letter</a>
+    <a href="#pitch">Pitch</a>
+    <a href="#projects">Projects</a>
   </div>
 </nav>
 
@@ -31,10 +31,22 @@
   <h1>Sooa<br>Kim</h1>
   <p class="role">Computer science senior building <b>backend and infrastructure</b> — systems that draw a clear line between what an AI model may decide and what must stay a deterministic rule.</p>
   <div class="meta">
-    <a href="mailto:127rtd37@gmail.com"><span class="k">Email</span>127rtd37@gmail.com</a>
-    <a href="https://github.com/SooaKim127"><span class="k">GitHub</span>SooaKim127</a>
-    <a href="https://linkedin.com/in/sooakim"><span class="k">LinkedIn</span>sooakim</a>
-    <span><span class="k">Based in</span>Seoul · Incheon, KR</span>
+    <a href="mailto:127rtd37@gmail.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.2 8-5.2V7H4Zm16 2.8-8 5.2-8-5.2V17h16V9.8Z"/></svg>
+      <span>127rtd37@gmail.com</span>
+    </a>
+    <a href="https://github.com/SooaKim127">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+      <span>SooaKim127</span>
+    </a>
+    <a href="https://linkedin.com/in/sooakim">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.64h.05c.53-1 1.83-2.06 3.76-2.06 4.02 0 4.76 2.65 4.76 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9V9Z"/></svg>
+      <span>sooakim</span>
+    </a>
+    <span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5Z"/></svg>
+      <span>Seoul · Incheon, KR</span>
+    </span>
   </div>
 </header>
 
@@ -68,8 +80,10 @@
   <p class="label">Resume<small>03 — Tailored for flex</small></p>
   <div class="body">
     <p class="r-h">Skills</p>
-    <div class="skills">
-      <span>Python</span><span>Java</span><span>Bash</span><span>Gemma</span><span>vLLM</span><span>AWS EC2 · IAM</span><span>Linux</span><span>Django</span><span>Git</span>
+    <div class="skill-lines">
+      <p><span class="sk">Languages</span>Python, Java, Bash</p>
+      <p><span class="sk">AI / LLM</span>Gemma, vLLM</p>
+      <p><span class="sk">Infrastructure</span>AWS (EC2, IAM), Linux, Django, Git</p>
     </div>
 
     <p class="r-h">Experience</p>
@@ -77,39 +91,27 @@
       <div class="xp-head"><strong>Forward Deployed Engineer</strong><span class="dates">APR 2026 — PRESENT</span></div>
       <div class="org">Popupstudio · Seoul, KR</div>
       <h4>Attendance Automation</h4>
-      <ul>
-        <li>Automated a client's manual attendance review, replacing per-exception cross-checks of entry logs, leave approvals, field-work records, and training calendars.</li>
-        <li>Designed the LLM protocol behind it, separating what the model could judge from what stayed a deterministic rule so each decision traced to a source record.</li>
-        <li>Escalated only unexplained cases to a Slack bot that asked the employee for an account and classified each reply, leaving managers only genuine exceptions.</li>
-        <li>Met all five success criteria set at kickoff and handed over a console the client now runs daily.</li>
-      </ul>
+      <p>Automated a client's manual attendance review, which had meant cross-checking entry logs, leave approvals, field-work records, and training calendars for every exception. I designed the LLM protocol behind it, separating what the model could judge from what stayed a deterministic rule, so each decision traced to a source record. Only unexplained cases escalated to a Slack bot that asked the employee for an account, and the console I handed over met all five success criteria set at kickoff — the client runs it daily.</p>
       <h4>Natural Language Staff Search</h4>
-      <ul>
-        <li>Replaced a two-step lookup across a work assignment table and a phone directory with a natural language search that returned the right staff member and extension.</li>
-        <li>Compared eight on-premise LLM configurations in the client's air-gapped network, selecting Gemma; served the model on client hardware with vLLM and integrated the search into their portal via SSO.</li>
-      </ul>
+      <p>Replaced a two-step lookup across a work assignment table and a phone directory with a natural language search that returns the right staff member and extension. After comparing eight on-premise LLM configurations in the client's air-gapped network, I selected Gemma, served it on client hardware with vLLM, and integrated the search into their portal via SSO.</p>
       <h4>Internal LLM Platform &amp; Access Control</h4>
-      <ul>
-        <li>Built Keyforge, a company-wide tool that issued and rotated per-user LLM API keys, giving every call an owner, a traceable cost, and a spending cap.</li>
-        <li>Packaged the team's agent harness and Django base template into a pip-installable scaffold so new projects started from a proven configuration.</li>
-        <li>Replaced shared AWS access with per-user IAM accounts and scoped policies; administered the team's servers and migrated central development onto a single self-hosted machine.</li>
-      </ul>
+      <p>Built Keyforge, a company-wide tool that issues and rotates per-user LLM API keys, giving every call an owner, a traceable cost, and a spending cap. I also packaged the team's agent harness and Django base template into a pip-installable scaffold, replaced shared AWS access with per-user IAM accounts and scoped policies, and administered the team's servers.</p>
     </div>
     <div class="xp">
       <div class="xp-head"><strong>Teaching Assistant</strong><span class="dates">AUG 2023 — JUN 2024</span></div>
       <div class="org">Stony Brook University · Incheon, KR</div>
-      <ul><li>Assisted CSE 114 Introduction to Object-Oriented Programming, a first-year Java course.</li></ul>
+      <p>Assisted CSE 114 Introduction to Object-Oriented Programming, a first-year Java course.</p>
     </div>
     <div class="xp">
       <div class="xp-head"><strong>Research Assistant</strong><span class="dates">JUN 2022 — MAY 2023</span></div>
       <div class="org">3Empower · Seoul, KR</div>
-      <ul><li>Analyzed power grid data for a Tanzania electrification project and authored the reports.</li></ul>
+      <p>Analyzed power grid data for a Tanzania electrification project and authored the reports.</p>
     </div>
 
     <p class="r-h">Education</p>
     <div class="xp">
       <div class="xp-head"><strong>Stony Brook University — BS in Computer Science</strong><span class="dates">EXP. JUN 2027</span></div>
-      <ul><li>Merit Scholarship, 2023 – Present</li></ul>
+      <p>Merit Scholarship, 2023 – Present.</p>
     </div>
 
     <a class="btn" href="assets/SooaKim_Resume.pdf" download>Download Resume (PDF) ↓</a>
@@ -171,5 +173,17 @@
   <span>STONY BROOK UNIVERSITY · 2026</span>
 </footer>
 
+<script>
+  const tabs = document.querySelectorAll('#tabs a');
+  const sections = [...tabs].map(a => document.querySelector(a.hash));
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        tabs.forEach(t => t.classList.toggle('active', t.hash === '#' + e.target.id));
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(s => s && spy.observe(s));
+</script>
 </body>
 </html>

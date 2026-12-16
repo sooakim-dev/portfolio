@@ -50,19 +50,25 @@ nav {
   border-bottom: 1px solid var(--line);
 }
 .nav-inner {
-  max-width: 960px; margin: 0 auto; padding: 16px 28px;
-  display: flex; align-items: baseline; gap: 22px;
+  max-width: 960px; margin: 0 auto; padding: 14px 28px 0;
+  display: flex; align-items: baseline;
 }
 .nav-inner .brand {
   font-family: var(--disp); font-weight: 600; letter-spacing: 0.16em;
-  font-size: 13px; text-transform: uppercase; text-decoration: none; margin-right: auto;
+  font-size: 13px; text-transform: uppercase; text-decoration: none;
 }
-.nav-inner .links { display: flex; gap: 18px; flex-wrap: wrap; }
-.nav-inner .links a {
-  font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--sub); text-decoration: none; font-weight: 500;
+.tabs {
+  max-width: 960px; margin: 0 auto; padding: 0 20px;
+  display: flex; gap: 4px; overflow-x: auto;
 }
-.nav-inner .links a:hover { color: var(--blue); }
+.tabs a {
+  padding: 10px 14px 12px; font-size: 15px; font-weight: 500;
+  color: var(--sub); text-decoration: none; white-space: nowrap;
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+  transition: color .15s;
+}
+.tabs a:hover { color: var(--ink); }
+.tabs a.active { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
 
 /* ---------- hero ---------- */
 .hero { max-width: 960px; margin: 0 auto; padding: 110px 28px 90px; }
@@ -81,15 +87,18 @@ nav {
 }
 .hero .role b { color: var(--ink); font-weight: 700; }
 .hero .meta {
-  display: flex; gap: 32px; flex-wrap: wrap; margin-top: 46px;
-  padding-top: 22px; border-top: 1px solid var(--line-ink);
+  display: flex; gap: 12px; flex-wrap: wrap; margin-top: 46px;
+  padding-top: 24px; border-top: 1px solid var(--line-ink);
 }
-.hero .meta a, .hero .meta span { font-size: 13.5px; color: var(--sub); text-decoration: none; }
-.hero .meta a:hover { color: var(--blue); }
-.hero .meta .k {
-  display: block; font-family: var(--disp); font-size: 10.5px; letter-spacing: 0.18em;
-  text-transform: uppercase; color: var(--faint); margin-bottom: 2px; font-weight: 500;
+.hero .meta > a, .hero .meta > span {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: none;
+  background: var(--sheet); border: 1px solid var(--line);
+  padding: 10px 16px; border-radius: 10px;
 }
+.hero .meta svg { width: 18px; height: 18px; fill: var(--ink); flex: none; }
+.hero .meta > a:hover { border-color: var(--blue); color: var(--blue); }
+.hero .meta > a:hover svg { fill: var(--blue); }
 
 /* ---------- sheets ---------- */
 .sheet {
@@ -146,12 +155,14 @@ nav {
   padding-bottom: 8px; border-bottom: 1px solid var(--line-ink);
 }
 .r-h:first-child { margin-top: 0; }
-.skills { display: flex; flex-wrap: wrap; gap: 8px; }
-.skills span {
-  font-size: 13px; background: var(--sheet-2); border: 1px solid var(--line);
-  padding: 5px 13px; border-radius: 999px; color: var(--sub); font-weight: 500;
+.skill-lines p { margin: 0 0 7px; font-size: 15px; }
+.skill-lines .sk {
+  display: inline-block; width: 130px; font-family: var(--disp);
+  font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--faint);
 }
 .xp { margin-bottom: 30px; }
+.xp p { font-size: 14.5px; color: color-mix(in srgb, var(--ink) 82%, var(--sub)); margin: 4px 0 0; }
 .xp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
 .xp-head strong { font-size: 17px; font-weight: 700; }
 .xp-head .dates {
