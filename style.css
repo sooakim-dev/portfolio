@@ -233,3 +233,17 @@ footer {
 }
 
 section, .r-h { scroll-margin-top: 80px; }
+
+/* job description block */
+.jd-body {
+  background: var(--sheet-2); border: 1px solid var(--line); border-radius: 2px;
+  padding: 30px 34px; margin-top: 28px;
+}
+.jd-body h3 {
+  font-family: var(--disp); font-size: 11.5px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--blue);
+  margin: 22px 0 8px;
+}
+.jd-body h3:first-child { margin-top: 0; }
+.jd-body p { font-size: 14px; color: color-mix(in srgb, var(--ink) 80%, var(--sub)); margin: 0 0 6px; max-width: none; }
+.tiny a { color: var(--sub); }
