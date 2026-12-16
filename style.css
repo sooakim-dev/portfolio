@@ -79,7 +79,6 @@ nav {
 .toc a:hover { color: var(--ink); }
 .toc a.active {
   color: var(--blue); font-weight: 700; border-left-color: var(--blue);
-  background: linear-gradient(90deg, var(--blue-soft), transparent 85%);
 }
 
 /* ---------- hero ---------- */
