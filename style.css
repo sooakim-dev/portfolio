@@ -232,7 +232,7 @@ footer {
   font-family: var(--disp); font-size: 11px; letter-spacing: 0.14em; color: var(--faint); font-weight: 500;
 }
 
-section, .r-h { scroll-margin-top: 80px; }
+section, .r-h, .proj { scroll-margin-top: 80px; }
 
 /* job description block */
 .jd-body {
