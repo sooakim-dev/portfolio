@@ -50,25 +50,29 @@ nav {
   border-bottom: 1px solid var(--line);
 }
 .nav-inner {
-  max-width: 960px; margin: 0 auto; padding: 14px 28px 0;
+  max-width: 960px; margin: 0 auto; padding: 14px 28px;
   display: flex; align-items: baseline;
 }
 .nav-inner .brand {
   font-family: var(--disp); font-weight: 600; letter-spacing: 0.16em;
   font-size: 13px; text-transform: uppercase; text-decoration: none;
 }
-.tabs {
-  max-width: 960px; margin: 0 auto; padding: 0 20px;
-  display: flex; gap: 4px; overflow-x: auto;
+/* velog-style right table of contents */
+.toc {
+  display: none;
+  position: fixed; top: 140px; left: calc(50% + 510px);
+  width: 220px; padding-left: 16px;
+  border-left: 2px solid var(--line);
 }
-.tabs a {
-  padding: 10px 14px 12px; font-size: 15px; font-weight: 500;
-  color: var(--sub); text-decoration: none; white-space: nowrap;
-  border-bottom: 2px solid transparent; margin-bottom: -1px;
-  transition: color .15s;
+@media (min-width: 1300px) { .toc { display: block; } }
+.toc a {
+  display: block; padding: 4px 0; font-size: 13.5px; line-height: 1.5;
+  color: var(--faint); text-decoration: none;
+  transition: color .12s, transform .12s;
 }
-.tabs a:hover { color: var(--ink); }
-.tabs a.active { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
+.toc a.sub { padding-left: 14px; font-size: 12.5px; }
+.toc a:hover { color: var(--ink); }
+.toc a.active { color: var(--ink); font-weight: 700; transform: translateX(2px); }
 
 /* ---------- hero ---------- */
 .hero { max-width: 960px; margin: 0 auto; padding: 110px 28px 90px; }
@@ -220,3 +224,5 @@ footer {
   display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
   font-family: var(--disp); font-size: 11px; letter-spacing: 0.14em; color: var(--faint); font-weight: 500;
 }
+
+section, .r-h { scroll-margin-top: 80px; }

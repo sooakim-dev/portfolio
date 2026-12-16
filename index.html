@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -16,15 +16,20 @@
   <div class="nav-inner">
     <a class="brand" href="#top">Sooa Kim</a>
   </div>
-  <div class="tabs" id="tabs">
-    <a href="#about">About</a>
-    <a href="#objective">Objective</a>
-    <a href="#resume">Resume</a>
-    <a href="#cover-letter">Cover Letter</a>
-    <a href="#pitch">Pitch</a>
-    <a href="#projects">Projects</a>
-  </div>
 </nav>
+
+<aside class="toc" aria-label="Table of contents">
+  <a href="#about" data-spy="about">About</a>
+  <a href="#objective" data-spy="objective">Objective</a>
+  <a href="#resume" data-spy="resume">Resume</a>
+  <a class="sub" href="#r-skills" data-spy="r-skills">Skills</a>
+  <a class="sub" href="#r-experience" data-spy="r-experience">Experience</a>
+  <a class="sub" href="#r-education" data-spy="r-education">Education</a>
+  <a href="#cover-letter" data-spy="cover-letter">Cover Letter</a>
+  <a href="#pitch" data-spy="pitch">Elevator Pitch</a>
+  <a href="#projects" data-spy="projects">Projects</a>
+</aside>
+
 
 <header class="hero" id="top">
   <p class="hello">Portfolio · Backend Engineer</p>
@@ -51,7 +56,7 @@
 </header>
 
 <section class="sheet" id="about">
-  <p class="label">About<small>01 — Who I am</small></p>
+  <p class="label">About</p>
   <div class="body">
     <h2>Hello — I'm an engineer who builds the structure first.</h2>
     <p>I grew up in a countryside town a forty-minute walk from the nearest convenience store, and until my last year of high school I had no phone — just a laptop. Technology always felt like a new civilization to me. The starting point was sixth grade, when my closest friend bolted an Arduino-powered CCTV camera to his front door so he could game in peace, and I decided I had to build things too.</p>
@@ -60,7 +65,7 @@
 </section>
 
 <section class="sheet" id="objective">
-  <p class="label">Objective<small>02 — Target role</small></p>
+  <p class="label">Objective</p>
   <div class="body">
     <h2>flex — Product Engineer<br>(AI Agent Backend)</h2>
     <p class="sub">I am applying to the Product Engineer (AI Agent Backend) opening in flex's Product Group. flex builds HR and workforce-management SaaS and is constructing a Multi-Agent AI environment where the central problem is <b class="ink">authorization management</b> — exactly the kind of system I want to spend the first years of my career building.</p>
@@ -80,16 +85,16 @@
 </section>
 
 <section class="sheet" id="resume">
-  <p class="label">Resume<small>03 — Tailored for flex</small></p>
+  <p class="label">Resume</p>
   <div class="body">
-    <p class="r-h">Skills</p>
+    <p class="r-h" id="r-skills">Skills</p>
     <div class="skill-lines">
       <p><span class="sk">Languages</span>Python, Java, Bash</p>
       <p><span class="sk">AI / LLM</span>Gemma, vLLM</p>
       <p><span class="sk">Infrastructure</span>AWS (EC2, IAM), Linux, Django, Git</p>
     </div>
 
-    <p class="r-h">Experience</p>
+    <p class="r-h" id="r-experience">Experience</p>
     <div class="xp">
       <div class="xp-head"><strong>Forward Deployed Engineer</strong><span class="dates">APR 2026 — PRESENT</span></div>
       <div class="org">Popupstudio · Seoul, KR</div>
@@ -111,7 +116,7 @@
       <p>Analyzed power grid data for a Tanzania electrification project and authored the reports.</p>
     </div>
 
-    <p class="r-h">Education</p>
+    <p class="r-h" id="r-education">Education</p>
     <div class="xp">
       <div class="xp-head"><strong>Stony Brook University — BS in Computer Science</strong><span class="dates">EXP. JUN 2027</span></div>
       <p>Merit Scholarship, 2023 – Present.</p>
@@ -122,7 +127,7 @@
 </section>
 
 <section class="sheet" id="cover-letter">
-  <p class="label">Cover Letter<small>04 — flex Product Group</small></p>
+  <p class="label">Cover Letter</p>
   <div class="body">
     <div class="letter-sheet">
       <p class="ld">OCTOBER 22, 2026 · HIRING MANAGER, PRODUCT GROUP, FLEX CORP.</p>
@@ -139,7 +144,7 @@
 </section>
 
 <section class="sheet" id="pitch">
-  <p class="label">Pitch<small>05 — 60 seconds</small></p>
+  <p class="label">Pitch</p>
   <div class="body">
     <h2>Elevator Pitch</h2>
     <div class="video-wrap">
@@ -153,7 +158,7 @@
 </section>
 
 <section class="sheet" id="projects">
-  <p class="label">Projects<small>06 — Selected work</small></p>
+  <p class="label">Projects</p>
   <div class="body">
     <div class="proj">
       <div class="proj-head"><strong>ssh-claude-xclip</strong><span class="tag">Open Source</span></div>
@@ -171,22 +176,18 @@
   </div>
 </section>
 
-<footer>
-  <span>SOOA KIM — CAR 251 PORTFOLIO</span>
-  <span>STONY BROOK UNIVERSITY · 2026</span>
-</footer>
 
 <script>
-  const tabs = document.querySelectorAll('#tabs a');
-  const sections = [...tabs].map(a => document.querySelector(a.hash));
-  const spy = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        tabs.forEach(t => t.classList.toggle('active', t.hash === '#' + e.target.id));
-      }
-    });
-  }, { rootMargin: '-20% 0px -70% 0px' });
-  sections.forEach(s => s && spy.observe(s));
+  const links = [...document.querySelectorAll('.toc a')];
+  const targets = links.map(a => document.getElementById(a.dataset.spy)).filter(Boolean);
+  function spy() {
+    const y = window.scrollY + 140;
+    let cur = targets[0];
+    for (const t of targets) if (t.offsetTop <= y) cur = t;
+    links.forEach(a => a.classList.toggle('active', a.dataset.spy === cur.id));
+  }
+  document.addEventListener('scroll', spy, { passive: true });
+  spy();
 </script>
 </body>
 </html>
