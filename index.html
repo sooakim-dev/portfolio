@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sooa Kim · Backend Engineer</title>
+<meta name="description" content="Portfolio of Sooa Kim — computer science senior at Stony Brook University and forward deployed engineer building backend systems and LLM infrastructure.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top">Sooa Kim</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#objective">Objective</a>
+      <a href="#resume">Resume</a>
+      <a href="#cover-letter">Cover Letter</a>
+      <a href="#pitch">Pitch</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <p class="hello">Portfolio · Backend Engineer</p>
+  <h1>Sooa<br>Kim</h1>
+  <p class="role">Computer science senior building <b>backend and infrastructure</b> — systems that draw a clear line between what an AI model may decide and what must stay a deterministic rule.</p>
+  <div class="meta">
+    <a href="mailto:127rtd37@gmail.com"><span class="k">Email</span>127rtd37@gmail.com</a>
+    <a href="https://github.com/SooaKim127"><span class="k">GitHub</span>SooaKim127</a>
+    <a href="https://linkedin.com/in/sooakim"><span class="k">LinkedIn</span>sooakim</a>
+    <span><span class="k">Based in</span>Seoul · Incheon, KR</span>
+  </div>
+</header>
+
+<section class="sheet" id="about">
+  <p class="label">About<small>01 — Who I am</small></p>
+  <div class="body">
+    <h2>Hello — I'm an engineer who builds the structure first.</h2>
+    <p>I grew up in a countryside town a forty-minute walk from the nearest convenience store, and until my last year of high school I had no phone — just a laptop. Technology always felt like a new civilization to me. The starting point was sixth grade, when my closest friend bolted an Arduino-powered CCTV camera to his front door so he could game in peace, and I decided I had to build things too.</p>
+    <p>Today I'm a computer science senior at Stony Brook University (SUNY Korea), working in parallel as a forward deployed engineer at Popupstudio, an AI transformation consultancy in Seoul. The work I keep coming back to is structural: setting access policy, packaging a team's hard-won setup so it isn't rebuilt from scratch, and deciding which calls a model may make and which must remain deterministic rules. <b>Once a problem has been worked out, I fix it in place so the next person never has to solve it again.</b></p>
+  </div>
+</section>
+
+<section class="sheet" id="objective">
+  <p class="label">Objective<small>02 — Target role</small></p>
+  <div class="body">
+    <h2>flex — Product Engineer<br>(AI Agent Backend)</h2>
+    <p class="sub">I am applying to the Product Engineer (AI Agent Backend) opening in flex's Product Group. flex builds HR and workforce-management SaaS and is constructing a Multi-Agent AI environment where the central problem is <b class="ink">authorization management</b> — exactly the kind of system I want to spend the first years of my career building.</p>
+    <div class="facts">
+      <div class="frow"><span class="fk">Position</span><span>Product Engineer (AI Agent Backend), Product Group</span></div>
+      <div class="frow"><span class="fk">Company</span><span>flex Corp. — HR &amp; workforce management SaaS</span></div>
+      <div class="frow"><span class="fk">Location</span><span>Bundang-gu, Seongnam-si, Gyeonggi-do, Korea</span></div>
+      <div class="frow"><span class="fk">Type</span><span>Full-time · rolling recruitment · entry-friendly (ability to learn valued over stack fluency)</span></div>
+      <div class="frow"><span class="fk">Stack</span><span>Kotlin · Python · Spring Boot · Spring AI · FastAPI · LiteLLM · LangChain · AWS Bedrock</span></div>
+    </div>
+    <a class="jd-link" href="https://flex.careers.team/job-descriptions/YG0dqJRzwe">View the live job posting ↗</a>
+    <p class="tiny">flex.careers.team — posted within the last 3 years, link verified.</p>
+  </div>
+</section>
+
+<section class="sheet" id="resume">
+  <p class="label">Resume<small>03 — Tailored for flex</small></p>
+  <div class="body">
+    <p class="r-h">Skills</p>
+    <div class="skills">
+      <span>Python</span><span>Java</span><span>Bash</span><span>Gemma</span><span>vLLM</span><span>AWS EC2 · IAM</span><span>Linux</span><span>Django</span><span>Git</span>
+    </div>
+
+    <p class="r-h">Experience</p>
+    <div class="xp">
+      <div class="xp-head"><strong>Forward Deployed Engineer</strong><span class="dates">APR 2026 — PRESENT</span></div>
+      <div class="org">Popupstudio · Seoul, KR</div>
+      <h4>Attendance Automation</h4>
+      <ul>
+        <li>Automated a client's manual attendance review, replacing per-exception cross-checks of entry logs, leave approvals, field-work records, and training calendars.</li>
+        <li>Designed the LLM protocol behind it, separating what the model could judge from what stayed a deterministic rule so each decision traced to a source record.</li>
+        <li>Escalated only unexplained cases to a Slack bot that asked the employee for an account and classified each reply, leaving managers only genuine exceptions.</li>
+        <li>Met all five success criteria set at kickoff and handed over a console the client now runs daily.</li>
+      </ul>
+      <h4>Natural Language Staff Search</h4>
+      <ul>
+        <li>Replaced a two-step lookup across a work assignment table and a phone directory with a natural language search that returned the right staff member and extension.</li>
+        <li>Compared eight on-premise LLM configurations in the client's air-gapped network, selecting Gemma; served the model on client hardware with vLLM and integrated the search into their portal via SSO.</li>
+      </ul>
+      <h4>Internal LLM Platform &amp; Access Control</h4>
+      <ul>
+        <li>Built Keyforge, a company-wide tool that issued and rotated per-user LLM API keys, giving every call an owner, a traceable cost, and a spending cap.</li>
+        <li>Packaged the team's agent harness and Django base template into a pip-installable scaffold so new projects started from a proven configuration.</li>
+        <li>Replaced shared AWS access with per-user IAM accounts and scoped policies; administered the team's servers and migrated central development onto a single self-hosted machine.</li>
+      </ul>
+    </div>
+    <div class="xp">
+      <div class="xp-head"><strong>Teaching Assistant</strong><span class="dates">AUG 2023 — JUN 2024</span></div>
+      <div class="org">Stony Brook University · Incheon, KR</div>
+      <ul><li>Assisted CSE 114 Introduction to Object-Oriented Programming, a first-year Java course.</li></ul>
+    </div>
+    <div class="xp">
+      <div class="xp-head"><strong>Research Assistant</strong><span class="dates">JUN 2022 — MAY 2023</span></div>
+      <div class="org">3Empower · Seoul, KR</div>
+      <ul><li>Analyzed power grid data for a Tanzania electrification project and authored the reports.</li></ul>
+    </div>
+
+    <p class="r-h">Education</p>
+    <div class="xp">
+      <div class="xp-head"><strong>Stony Brook University — BS in Computer Science</strong><span class="dates">EXP. JUN 2027</span></div>
+      <ul><li>Merit Scholarship, 2023 – Present</li></ul>
+    </div>
+
+    <a class="btn" href="assets/SooaKim_Resume.pdf" download>Download Resume (PDF) ↓</a>
+  </div>
+</section>
+
+<section class="sheet" id="cover-letter">
+  <p class="label">Cover Letter<small>04 — flex Product Group</small></p>
+  <div class="body">
+    <div class="letter-sheet">
+      <p class="ld">OCTOBER 22, 2026 · HIRING MANAGER, PRODUCT GROUP, FLEX CORP.</p>
+      <p>Dear Hiring Manager:</p>
+      <p>I am a computer science senior at Stony Brook University, graduating in June 2027, and I am writing to apply for the Product Engineer position on the AI Agent Backend side of your Product Group, posted on flex's careers page. Popupstudio, where I work as a forward deployed engineer, is an AI transformation consultancy. My own team runs flex internally, so when a client asked us for attendance automation this year, I took on the survey of how established products had solved it and spent several weeks in flex's feature set and public API.</p>
+      <p>Reading your engineering blog is what turned that research into an application. The series on an AI-readable codebase separates what a build guardrail makes impossible from what a document only recommends, and that distinction is what I have thought about longest in building with AI. On the attendance project, idempotency and traceability were what mattered, and the hard part was giving that logic a structure and deciding how far into it a model could reach. Unexplained attendance went to a chat that asked the employee for a reason; the collected reasons produced a recommendation, and nothing was reflected until a manager approved it. Records were settled idempotently; interpretation stayed a proposal standing in front of that approval. Only a free-text account such as "I was at off-site training and could not badge in" went to the model, to be weighed against that day's training calendar.</p>
+      <p>Your posting puts authorization at the center, and I met a much smaller version of it. Our team's LLM API keys were not managed centrally and no limit was enforced per key, so I adapted LiteLLM into an internal service, Keyforge: one key per user or project, every call with an owner and a traceable cost, every key with a spending cap.</p>
+      <p>Administering the team's servers, and packaging our agent harness and Django base template into a pip-installable scaffold so the next project could start from a working configuration, come from one habit: once something has been worked out, I would rather fix it in place than let the next person work it out again. Data consistency gets the same treatment, because in attendance and payroll a single wrong determination does not stay in one place.</p>
+      <p>I would welcome the chance to bring that way of working to the AI Agent Backend team and contribute to the agent foundation flex is building. Thank you for considering my application. I look forward to discussing the position further, and can be reached at 127rtd37@gmail.com.</p>
+      <p class="sig">Sincerely,<br><b>Sooa Kim</b></p>
+    </div>
+    <a class="btn" href="assets/SooaKim_CoverLetter.pdf" download>Download Cover Letter (PDF) ↓</a>
+  </div>
+</section>
+
+<section class="sheet" id="pitch">
+  <p class="label">Pitch<small>05 — 60 seconds</small></p>
+  <div class="body">
+    <h2>Elevator Pitch</h2>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/_v86Az_87z4" title="Elevator pitch — Sooa Kim" loading="lazy" allowfullscreen></iframe>
+      <div class="video-meta">
+        <span>A short introduction, recorded for CAR 251</span>
+        <a href="https://www.youtube.com/watch?v=_v86Az_87z4">Watch on YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="projects">
+  <p class="label">Projects<small>06 — Selected work</small></p>
+  <div class="body">
+    <div class="proj">
+      <div class="proj-head"><strong>ssh-claude-xclip</strong><span class="tag">Open Source</span></div>
+      <p>Pushes macOS clipboard images to a remote Claude Code session over plain outbound SSH — no listening port, no reverse tunnel. A PATH shim keeps teammates on one server from crossing clipboards, and a freshness window with a PNG end-chunk check rejects stale or truncated uploads.</p>
+      <a href="https://github.com/Sooa-Popupstudio/ssh-claude-xclip">github.com/Sooa-Popupstudio/ssh-claude-xclip ↗</a>
+    </div>
+    <div class="proj">
+      <div class="proj-head"><strong>Keyforge</strong><span class="tag">Internal Platform</span></div>
+      <p>Company-wide LLM key management built on LiteLLM: one key per user or project, every call with an owner and a traceable cost, every key with a spending cap. Replaced a drawer of shared keys with an auditable system.</p>
+    </div>
+    <div class="proj">
+      <div class="proj-head"><strong>Jirit</strong><span class="tag">1st Place · Hackathon</span></div>
+      <p>First place at the 2023 Jeju Digital Social Innovation Hackathon — a power monitoring platform pairing real-time household usage with incentive-driven demand response, grounded in Jeju's time-of-use rate system.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>SOOA KIM — CAR 251 PORTFOLIO</span>
+  <span>STONY BROOK UNIVERSITY · 2026</span>
+</footer>
+
+</body>
+</html>
