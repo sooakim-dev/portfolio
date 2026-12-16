@@ -139,6 +139,9 @@ nav {
   font-family: var(--disp); font-size: 10.5px; letter-spacing: 0.18em;
   text-transform: uppercase; color: var(--faint); padding-top: 4px; font-weight: 500;
 }
+.jd-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.jd-sub { font-size: 13px; color: var(--faint); text-decoration: underline; text-underline-offset: 3px; margin-top: 26px; }
+.jd-sub:hover { color: var(--blue); }
 .jd-link {
   display: inline-flex; align-items: center; gap: 10px; margin-top: 26px;
   font-size: 14px; font-weight: 700; letter-spacing: 0.01em;
