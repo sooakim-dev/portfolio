@@ -165,7 +165,7 @@ nav {
 /* resume */
 .r-h {
   font-family: var(--disp); font-size: 11.5px; font-weight: 600; letter-spacing: 0.22em;
-  text-transform: uppercase; color: var(--blue); margin: 0 0 16px; padding-top: 72px;
+  text-transform: uppercase; color: var(--blue); margin: 0 0 16px; padding-top: 44px;
   padding-bottom: 8px; border-bottom: 1px solid var(--line-ink);
 }
 .r-h:first-child { padding-top: 0; }
